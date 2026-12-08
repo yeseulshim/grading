@@ -1,0 +1,17 @@
+[project]
+name = "grading"
+version = "0.1.0"
+description = "Student grading and lookup web service with Streamlit, Pandas, and SQLite"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.38.0",
+    "pandas>=2.2.0",
+    "openpyxl>=3.1.0",
+    "xlrd>=2.0.1",
+    "openai>=1.40.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
